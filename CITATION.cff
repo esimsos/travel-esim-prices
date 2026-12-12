@@ -6,6 +6,8 @@ authors:
   - name: "eSIM SOS"
     website: "https://esimsos.net"
 url: "https://esimsos.net/data"
+doi: 10.5281/zenodo.25122411
+repository-code: "https://github.com/esimsos/travel-esim-prices"
 date-released: 2026-12-12
 license: CC-BY-4.0
 keywords:

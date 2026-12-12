@@ -1,5 +1,7 @@
 # Travel eSIM prices by country — open data (eSIM SOS)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25122411.svg)](https://doi.org/10.5281/zenodo.25122411)
+
 [Русский](#русский) · [English](#english)
 
 ## Русский
