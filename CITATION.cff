@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+type: dataset
+title: "Travel eSIM prices by country — open data (eSIM SOS)"
+authors:
+  - name: "eSIM SOS"
+    website: "https://esimsos.net"
+url: "https://esimsos.net/data"
+date-released: 2026-12-12
+license: CC-BY-4.0
+keywords:
+  - eSIM
+  - travel eSIM
+  - mobile data
+  - prices
+  - open data
