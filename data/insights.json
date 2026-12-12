@@ -1,0 +1,1359 @@
+{
+  "generated_at": "2026-12-11T16:17:11.808Z",
+  "methodology_version": "1.0",
+  "min_group_size": 20,
+  "publisher": "eSIM SOS (esimsos.net)",
+  "rules": "Только агрегаты; группы меньше 20 наблюдений не публикуются; недели по МСК; проценты округлены до целых, рубли до 10 ₽. Без идентификаторов покупателей, оптовых цен и маржи.",
+  "changelog": [
+    {
+      "date": "2026-11-01",
+      "note": "Добавлены расход по странам и по точному объёму пакета: usage_fully_used_by_*, usage_expired_packages_by_*, usage_daily_rate_early_by_* (группы от 20 наблюдений); прежние формулы не менялись. Список eSIM поставщика теперь читается до 5000 профилей. До этой версии сборщик читал не больше 1000 профилей: в версиях по 26.10.2026 включительно пул был меньше потолка (933 профиля на 26.10), но полнота пула отдельно не проверялась."
+    }
+  ],
+  "metrics": {
+    "usage_bounds": [
+      {
+        "group": "все подключённые профили",
+        "n": 1087,
+        "fully_used_pct_lower_bound": 28,
+        "fully_used_pct_upper_bound": 36,
+        "finished_packages": 791
+      }
+    ],
+    "usage_bounds_by_package_size": [
+      {
+        "group": "1–3 ГБ",
+        "n": 357,
+        "fully_used_pct_lower_bound": 37,
+        "fully_used_pct_upper_bound": 41,
+        "finished_packages": 295
+      },
+      {
+        "group": "5 ГБ",
+        "n": 142,
+        "fully_used_pct_lower_bound": 35,
+        "fully_used_pct_upper_bound": 42,
+        "finished_packages": 118
+      },
+      {
+        "group": "20 ГБ и больше",
+        "n": 214,
+        "fully_used_pct_lower_bound": 15,
+        "fully_used_pct_upper_bound": 22,
+        "finished_packages": 124
+      },
+      {
+        "group": "10 ГБ",
+        "n": 343,
+        "fully_used_pct_lower_bound": 22,
+        "fully_used_pct_upper_bound": 32,
+        "finished_packages": 227
+      }
+    ],
+    "usage_bounds_by_country": [
+      {
+        "group": "Турция",
+        "n": 304,
+        "fully_used_pct_lower_bound": 31,
+        "fully_used_pct_upper_bound": 38,
+        "finished_packages": 233
+      },
+      {
+        "group": "остальные страны вместе",
+        "n": 783,
+        "fully_used_pct_lower_bound": 27,
+        "fully_used_pct_upper_bound": 34,
+        "finished_packages": 558
+      }
+    ],
+    "usage_mature_cohort": [
+      {
+        "group": "все страны, пакеты со сроком, уже прошедшим",
+        "n": 740,
+        "fully_used_pct": 31,
+        "share_used_p25_pct": 35,
+        "share_used_median_pct": 76,
+        "share_used_p75_pct": 100,
+        "gb_used_median": 3,
+        "gb_used_p25": 1.4,
+        "gb_used_p75": 8.5,
+        "not_fully_used_median_left_pct": 52
+      },
+      {
+        "group": "Турция",
+        "n": 223,
+        "fully_used_pct": 35,
+        "share_used_p25_pct": 34,
+        "share_used_median_pct": 79,
+        "share_used_p75_pct": 100,
+        "gb_used_median": 5,
+        "gb_used_p25": 1.9,
+        "gb_used_p75": 10,
+        "not_fully_used_median_left_pct": 56
+      },
+      {
+        "group": "остальные страны вместе",
+        "n": 517,
+        "fully_used_pct": 30,
+        "share_used_p25_pct": 36,
+        "share_used_median_pct": 75,
+        "share_used_p75_pct": 100,
+        "gb_used_median": 3,
+        "gb_used_p25": 1.2,
+        "gb_used_p75": 6.6,
+        "not_fully_used_median_left_pct": 50
+      }
+    ],
+    "usage_mature_cohort_by_package_size": [
+      {
+        "group": "1–3 ГБ",
+        "n": 287,
+        "fully_used_pct": 38,
+        "share_used_p25_pct": 38,
+        "share_used_median_pct": 81,
+        "share_used_p75_pct": 100,
+        "gb_used_median": 1.7,
+        "gb_used_p25": 0.7,
+        "gb_used_p75": 3,
+        "not_fully_used_median_left_pct": 52
+      },
+      {
+        "group": "5 ГБ",
+        "n": 113,
+        "fully_used_pct": 35,
+        "share_used_p25_pct": 49,
+        "share_used_median_pct": 83,
+        "share_used_p75_pct": 100,
+        "gb_used_median": 4.5,
+        "gb_used_p25": 2.5,
+        "gb_used_p75": 5,
+        "not_fully_used_median_left_pct": 44
+      },
+      {
+        "group": "20 ГБ и больше",
+        "n": 124,
+        "fully_used_pct": 19,
+        "share_used_p25_pct": 30,
+        "share_used_median_pct": 49,
+        "share_used_p75_pct": 95,
+        "gb_used_median": 12.2,
+        "gb_used_p25": 6.4,
+        "gb_used_p75": 20,
+        "not_fully_used_median_left_pct": 57
+      },
+      {
+        "group": "10 ГБ",
+        "n": 216,
+        "fully_used_pct": 28,
+        "share_used_p25_pct": 31,
+        "share_used_median_pct": 74,
+        "share_used_p75_pct": 100,
+        "gb_used_median": 7.5,
+        "gb_used_p25": 3.1,
+        "gb_used_p75": 10,
+        "not_fully_used_median_left_pct": 48
+      }
+    ],
+    "usage_daily_rate_early": [
+      {
+        "group": "профили 1–10 дней после первого подключения, все страны",
+        "n": 71,
+        "gb_per_day_median_lower_bound": 0.6,
+        "gb_per_day_p25": 0.3,
+        "gb_per_day_p75": 1.1,
+        "exhausted_pct": 11
+      },
+      {
+        "group": "остальные страны вместе",
+        "n": 60,
+        "gb_per_day_median_lower_bound": 0.6,
+        "gb_per_day_p25": 0.3,
+        "gb_per_day_p75": 1.2,
+        "exhausted_pct": 10
+      }
+    ],
+    "usage_fully_used_by_country": [
+      {
+        "group": "Турция",
+        "n": 296,
+        "fully_used_pct_lower_bound": 30,
+        "expired_packages": 215,
+        "fully_used_pct_expired": 35
+      },
+      {
+        "group": "Грузия",
+        "n": 60,
+        "fully_used_pct_lower_bound": 32,
+        "expired_packages": 53,
+        "fully_used_pct_expired": 32
+      },
+      {
+        "group": "Египет",
+        "n": 79,
+        "fully_used_pct_lower_bound": 29,
+        "expired_packages": 48,
+        "fully_used_pct_expired": 38
+      },
+      {
+        "group": "Казахстан",
+        "n": 37,
+        "fully_used_pct_lower_bound": 22,
+        "expired_packages": 29,
+        "fully_used_pct_expired": 28
+      },
+      {
+        "group": "Беларусь",
+        "n": 67,
+        "fully_used_pct_lower_bound": 27,
+        "expired_packages": 60,
+        "fully_used_pct_expired": 28
+      },
+      {
+        "group": "Армения",
+        "n": 38,
+        "fully_used_pct_lower_bound": 32,
+        "expired_packages": 27,
+        "fully_used_pct_expired": 37
+      },
+      {
+        "group": "Узбекистан",
+        "n": 34,
+        "fully_used_pct_lower_bound": 21,
+        "expired_packages": 21,
+        "fully_used_pct_expired": 14
+      },
+      {
+        "group": "Китай",
+        "n": 81,
+        "fully_used_pct_lower_bound": 41,
+        "expired_packages": 53,
+        "fully_used_pct_expired": 42
+      },
+      {
+        "group": "ОАЭ",
+        "n": 52,
+        "fully_used_pct_lower_bound": 35,
+        "expired_packages": 25,
+        "fully_used_pct_expired": 44
+      },
+      {
+        "group": "Вьетнам",
+        "n": 25,
+        "fully_used_pct_lower_bound": 20,
+        "expired_packages": null,
+        "fully_used_pct_expired": null
+      },
+      {
+        "group": "Таиланд",
+        "n": 66,
+        "fully_used_pct_lower_bound": 15,
+        "expired_packages": 35,
+        "fully_used_pct_expired": 20
+      }
+    ],
+    "usage_expired_packages_by_country": [
+      {
+        "group": "Турция",
+        "n": 215,
+        "gb_used_median": 4.3,
+        "gb_used_p25": 1.6,
+        "gb_used_p75": 10,
+        "fully_used_pct": 35,
+        "package_gb_median": 10
+      },
+      {
+        "group": "Грузия",
+        "n": 53,
+        "gb_used_median": 2.5,
+        "gb_used_p25": 1,
+        "gb_used_p75": 4.6,
+        "fully_used_pct": 32,
+        "package_gb_median": 3
+      },
+      {
+        "group": "Египет",
+        "n": 48,
+        "gb_used_median": 2.9,
+        "gb_used_p25": 1.4,
+        "gb_used_p75": 5,
+        "fully_used_pct": 38,
+        "package_gb_median": 5
+      },
+      {
+        "group": "Казахстан",
+        "n": 29,
+        "gb_used_median": 2.5,
+        "gb_used_p25": 0.8,
+        "gb_used_p75": 4.2,
+        "fully_used_pct": 28,
+        "package_gb_median": 5
+      },
+      {
+        "group": "Беларусь",
+        "n": 60,
+        "gb_used_median": 2.8,
+        "gb_used_p25": 1.2,
+        "gb_used_p75": 3.9,
+        "fully_used_pct": 28,
+        "package_gb_median": 3
+      },
+      {
+        "group": "Армения",
+        "n": 27,
+        "gb_used_median": 2.2,
+        "gb_used_p25": 1,
+        "gb_used_p75": 3,
+        "fully_used_pct": 37,
+        "package_gb_median": 3
+      },
+      {
+        "group": "Узбекистан",
+        "n": 21,
+        "gb_used_median": 2.2,
+        "gb_used_p25": 1.1,
+        "gb_used_p75": 3,
+        "fully_used_pct": 14,
+        "package_gb_median": 5
+      },
+      {
+        "group": "Китай",
+        "n": 53,
+        "gb_used_median": 4.8,
+        "gb_used_p25": 2.8,
+        "gb_used_p75": 9.8,
+        "fully_used_pct": 42,
+        "package_gb_median": 5
+      },
+      {
+        "group": "ОАЭ",
+        "n": 25,
+        "gb_used_median": 5,
+        "gb_used_p25": 2,
+        "gb_used_p75": 9.8,
+        "fully_used_pct": 44,
+        "package_gb_median": 5
+      },
+      {
+        "group": "Таиланд",
+        "n": 35,
+        "gb_used_median": 3.2,
+        "gb_used_p25": 1.8,
+        "gb_used_p75": 9.3,
+        "fully_used_pct": 20,
+        "package_gb_median": 10
+      }
+    ],
+    "usage_fully_used_by_package_size": [
+      {
+        "group": "1 ГБ",
+        "n": 76,
+        "fully_used_pct_lower_bound": 41,
+        "expired_packages": 69,
+        "fully_used_pct_expired": 43
+      },
+      {
+        "group": "5 ГБ",
+        "n": 140,
+        "fully_used_pct_lower_bound": 35,
+        "expired_packages": 106,
+        "fully_used_pct_expired": 36
+      },
+      {
+        "group": "20 ГБ",
+        "n": 183,
+        "fully_used_pct_lower_bound": 15,
+        "expired_packages": 101,
+        "fully_used_pct_expired": 20
+      },
+      {
+        "group": "10 ГБ",
+        "n": 331,
+        "fully_used_pct_lower_bound": 23,
+        "expired_packages": 212,
+        "fully_used_pct_expired": 27
+      },
+      {
+        "group": "3 ГБ",
+        "n": 256,
+        "fully_used_pct_lower_bound": 34,
+        "expired_packages": 197,
+        "fully_used_pct_expired": 36
+      },
+      {
+        "group": "50 ГБ",
+        "n": 21,
+        "fully_used_pct_lower_bound": 24,
+        "expired_packages": null,
+        "fully_used_pct_expired": null
+      }
+    ],
+    "usage_expired_packages_by_package_size": [
+      {
+        "group": "1 ГБ",
+        "n": 69,
+        "gb_used_median": 0.9,
+        "gb_used_p25": 0.3,
+        "gb_used_p75": 1,
+        "fully_used_pct": 43,
+        "package_gb_median": 1
+      },
+      {
+        "group": "5 ГБ",
+        "n": 106,
+        "gb_used_median": 4.2,
+        "gb_used_p25": 2.3,
+        "gb_used_p75": 5,
+        "fully_used_pct": 36,
+        "package_gb_median": 5
+      },
+      {
+        "group": "20 ГБ",
+        "n": 101,
+        "gb_used_median": 9.6,
+        "gb_used_p25": 6,
+        "gb_used_p75": 19.1,
+        "fully_used_pct": 20,
+        "package_gb_median": 20
+      },
+      {
+        "group": "10 ГБ",
+        "n": 212,
+        "gb_used_median": 6.7,
+        "gb_used_p25": 2.9,
+        "gb_used_p75": 10,
+        "fully_used_pct": 27,
+        "package_gb_median": 10
+      },
+      {
+        "group": "3 ГБ",
+        "n": 197,
+        "gb_used_median": 2.5,
+        "gb_used_p25": 1,
+        "gb_used_p75": 3,
+        "fully_used_pct": 36,
+        "package_gb_median": 3
+      }
+    ],
+    "usage_daily_rate_early_by_package_size": [
+      {
+        "group": "10 ГБ",
+        "n": 29,
+        "gb_per_day_median_lower_bound": 0.6,
+        "gb_per_day_p25": 0.3,
+        "gb_per_day_p75": 1.1,
+        "exhausted_pct": 3
+      }
+    ],
+    "delivery_speed": [
+      {
+        "group": "сайт и приложения",
+        "n": 794,
+        "issued": 794,
+        "not_issued": 0,
+        "median_seconds": 1.3,
+        "p90_seconds": 14.7,
+        "within_2min_pct": 92,
+        "within_5min_pct": 93
+      },
+      {
+        "group": "площадка GGSel",
+        "n": 103,
+        "issued": 103,
+        "not_issued": 0,
+        "median_seconds": 1.6,
+        "p90_seconds": 7.7,
+        "within_2min_pct": 97,
+        "within_5min_pct": 97
+      },
+      {
+        "group": "площадка Playerok",
+        "n": 155,
+        "issued": 155,
+        "not_issued": 0,
+        "median_seconds": 1.6,
+        "p90_seconds": 9.5,
+        "within_2min_pct": 92,
+        "within_5min_pct": 92
+      }
+    ],
+    "delivery_speed_by_payment_method": [
+      {
+        "group": "СБП",
+        "n": 678,
+        "issued": 678,
+        "not_issued": 0,
+        "median_seconds": 1.3,
+        "p90_seconds": 18.3,
+        "within_2min_pct": 92,
+        "within_5min_pct": 92
+      },
+      {
+        "group": "карта",
+        "n": 96,
+        "issued": 96,
+        "not_issued": 0,
+        "median_seconds": 1.3,
+        "p90_seconds": 6.4,
+        "within_2min_pct": 95,
+        "within_5min_pct": 95
+      }
+    ],
+    "activation": [
+      {
+        "group": "все каналы",
+        "n": 1322,
+        "installed_within_1h_pct": 75,
+        "connected_within_1h_pct": 34,
+        "installed_within_24h_pct": 86,
+        "connected_within_24h_pct": 63,
+        "installed_within_7d_pct": 92,
+        "connected_within_7d_pct": 81,
+        "never_connected_30d_pct": 18,
+        "n_for_30d": 917,
+        "cancelled_or_replaced_pct": 16
+      },
+      {
+        "group": "сайт и приложения",
+        "n": 969,
+        "installed_within_1h_pct": 77,
+        "connected_within_1h_pct": 38,
+        "installed_within_24h_pct": 86,
+        "connected_within_24h_pct": 69,
+        "installed_within_7d_pct": 93,
+        "connected_within_7d_pct": 88,
+        "never_connected_30d_pct": 11,
+        "n_for_30d": 641,
+        "cancelled_or_replaced_pct": 9
+      },
+      {
+        "group": "площадки",
+        "n": 353,
+        "installed_within_1h_pct": 72,
+        "connected_within_1h_pct": 22,
+        "installed_within_24h_pct": 85,
+        "connected_within_24h_pct": 45,
+        "installed_within_7d_pct": 90,
+        "connected_within_7d_pct": 63,
+        "never_connected_30d_pct": 34,
+        "n_for_30d": 276,
+        "cancelled_or_replaced_pct": 34
+      }
+    ],
+    "activation_context": [
+      {
+        "group": "всего",
+        "profiles_cancelled_counted_as_not_connected": 209,
+        "orders_without_profile_in_pool": 184,
+        "orders_total": 1506
+      }
+    ],
+    "lead_time_to_first_use": [
+      {
+        "group": "первое подключение после покупки",
+        "n": 956,
+        "median_days": 0.2,
+        "p25_days": 0,
+        "p75_days": 0.9,
+        "p90_days": 2.5,
+        "within_24h_pct": 77,
+        "d1_3_pct": 14,
+        "d3_7_pct": 7,
+        "d7_plus_pct": 2,
+        "base_all_profiles_older_14d": 960
+      }
+    ],
+    "orders_by_country": [
+      {
+        "group": "Турция",
+        "n": 399,
+        "share_pct": 26
+      },
+      {
+        "group": "Китай",
+        "n": 123,
+        "share_pct": 8
+      },
+      {
+        "group": "Египет",
+        "n": 108,
+        "share_pct": 7
+      },
+      {
+        "group": "Грузия",
+        "n": 87,
+        "share_pct": 6
+      },
+      {
+        "group": "Таиланд",
+        "n": 85,
+        "share_pct": 6
+      },
+      {
+        "group": "Беларусь",
+        "n": 84,
+        "share_pct": 6
+      },
+      {
+        "group": "ОАЭ",
+        "n": 78,
+        "share_pct": 5
+      },
+      {
+        "group": "Казахстан",
+        "n": 69,
+        "share_pct": 5
+      },
+      {
+        "group": "Узбекистан",
+        "n": 62,
+        "share_pct": 4
+      },
+      {
+        "group": "Армения",
+        "n": 50,
+        "share_pct": 3
+      },
+      {
+        "group": "Индонезия",
+        "n": 45,
+        "share_pct": 3
+      },
+      {
+        "group": "Вьетнам",
+        "n": 33,
+        "share_pct": 2
+      },
+      {
+        "group": "Япония",
+        "n": 29,
+        "share_pct": 2
+      },
+      {
+        "group": "NO",
+        "n": 29,
+        "share_pct": 2
+      },
+      {
+        "group": "MO",
+        "n": 24,
+        "share_pct": 2
+      },
+      {
+        "group": "остальные страны вместе",
+        "n": 201,
+        "share_pct": 13
+      }
+    ],
+    "orders_by_region": [
+      {
+        "group": "Турция",
+        "n": 399,
+        "share_pct": 26
+      },
+      {
+        "group": "СНГ и Кавказ",
+        "n": 385,
+        "share_pct": 26
+      },
+      {
+        "group": "Европа",
+        "n": 55,
+        "share_pct": 4
+      },
+      {
+        "group": "Ближний Восток и Африка",
+        "n": 203,
+        "share_pct": 13
+      },
+      {
+        "group": "Азия",
+        "n": 347,
+        "share_pct": 23
+      },
+      {
+        "group": "Другое",
+        "n": 117,
+        "share_pct": 8
+      }
+    ],
+    "weekly_dynamics": [
+      {
+        "group": "неделя с 2026-08-31",
+        "n": 20,
+        "turkey_pct": 55,
+        "cis_caucasus_pct": 25,
+        "asia_pct": 5,
+        "middle_east_africa_pct": 10,
+        "europe_pct": 5,
+        "marketplace_pct": 0
+      },
+      {
+        "group": "неделя с 2026-09-07",
+        "n": 83,
+        "turkey_pct": 36,
+        "cis_caucasus_pct": 16,
+        "asia_pct": 20,
+        "middle_east_africa_pct": 14,
+        "europe_pct": 7,
+        "marketplace_pct": 2
+      },
+      {
+        "group": "неделя с 2026-09-14",
+        "n": 68,
+        "turkey_pct": 31,
+        "cis_caucasus_pct": 25,
+        "asia_pct": 21,
+        "middle_east_africa_pct": 13,
+        "europe_pct": 4,
+        "marketplace_pct": 41
+      },
+      {
+        "group": "неделя с 2026-09-21",
+        "n": 106,
+        "turkey_pct": 26,
+        "cis_caucasus_pct": 30,
+        "asia_pct": 23,
+        "middle_east_africa_pct": 7,
+        "europe_pct": 7,
+        "marketplace_pct": 35
+      },
+      {
+        "group": "неделя с 2026-09-28",
+        "n": 83,
+        "turkey_pct": 33,
+        "cis_caucasus_pct": 33,
+        "asia_pct": 12,
+        "middle_east_africa_pct": 11,
+        "europe_pct": 6,
+        "marketplace_pct": 35
+      },
+      {
+        "group": "неделя с 2026-10-05",
+        "n": 78,
+        "turkey_pct": 31,
+        "cis_caucasus_pct": 32,
+        "asia_pct": 22,
+        "middle_east_africa_pct": 3,
+        "europe_pct": 5,
+        "marketplace_pct": 60
+      },
+      {
+        "group": "неделя с 2026-10-12",
+        "n": 85,
+        "turkey_pct": 36,
+        "cis_caucasus_pct": 24,
+        "asia_pct": 19,
+        "middle_east_africa_pct": 9,
+        "europe_pct": 4,
+        "marketplace_pct": 44
+      },
+      {
+        "group": "неделя с 2026-10-19",
+        "n": 130,
+        "turkey_pct": 32,
+        "cis_caucasus_pct": 31,
+        "asia_pct": 20,
+        "middle_east_africa_pct": 12,
+        "europe_pct": 2,
+        "marketplace_pct": 24
+      },
+      {
+        "group": "неделя с 2026-10-26",
+        "n": 134,
+        "turkey_pct": 25,
+        "cis_caucasus_pct": 36,
+        "asia_pct": 14,
+        "middle_east_africa_pct": 12,
+        "europe_pct": 4,
+        "marketplace_pct": 27
+      },
+      {
+        "group": "неделя с 2026-11-02",
+        "n": 161,
+        "turkey_pct": 19,
+        "cis_caucasus_pct": 26,
+        "asia_pct": 28,
+        "middle_east_africa_pct": 17,
+        "europe_pct": 2,
+        "marketplace_pct": 16
+      },
+      {
+        "group": "неделя с 2026-11-09",
+        "n": 110,
+        "turkey_pct": 19,
+        "cis_caucasus_pct": 26,
+        "asia_pct": 30,
+        "middle_east_africa_pct": 13,
+        "europe_pct": 1,
+        "marketplace_pct": 9
+      },
+      {
+        "group": "неделя с 2026-11-16",
+        "n": 133,
+        "turkey_pct": 29,
+        "cis_caucasus_pct": 17,
+        "asia_pct": 33,
+        "middle_east_africa_pct": 8,
+        "europe_pct": 2,
+        "marketplace_pct": 26
+      },
+      {
+        "group": "неделя с 2026-11-23",
+        "n": 145,
+        "turkey_pct": 23,
+        "cis_caucasus_pct": 16,
+        "asia_pct": 27,
+        "middle_east_africa_pct": 22,
+        "europe_pct": 5,
+        "marketplace_pct": 12
+      },
+      {
+        "group": "неделя с 2026-11-30",
+        "n": 111,
+        "turkey_pct": 14,
+        "cis_caucasus_pct": 27,
+        "asia_pct": 23,
+        "middle_east_africa_pct": 23,
+        "europe_pct": 2,
+        "marketplace_pct": 9
+      },
+      {
+        "group": "неделя с 2026-12-07",
+        "n": 59,
+        "turkey_pct": 22,
+        "cis_caucasus_pct": 19,
+        "asia_pct": 27,
+        "middle_east_africa_pct": 22,
+        "europe_pct": 2,
+        "marketplace_pct": 15
+      }
+    ],
+    "bundles_volume_x_duration": [
+      {
+        "group": "10 ГБ на 30 дн.",
+        "n": 404,
+        "share_pct": 27
+      },
+      {
+        "group": "3 ГБ на 15 дн.",
+        "n": 331,
+        "share_pct": 22
+      },
+      {
+        "group": "20 ГБ на 30 дн.",
+        "n": 214,
+        "share_pct": 14
+      },
+      {
+        "group": "5 ГБ на 30 дн.",
+        "n": 185,
+        "share_pct": 12
+      },
+      {
+        "group": "1 ГБ на 7 дн.",
+        "n": 180,
+        "share_pct": 12
+      },
+      {
+        "group": "3 ГБ на 30 дн.",
+        "n": 110,
+        "share_pct": 7
+      },
+      {
+        "group": "прочие связки вместе",
+        "n": 26,
+        "share_pct": 2
+      }
+    ],
+    "orders_by_package_size": [
+      {
+        "group": "1–3 ГБ",
+        "n": 623,
+        "share_pct": 43
+      },
+      {
+        "group": "5 ГБ",
+        "n": 185,
+        "share_pct": 13
+      },
+      {
+        "group": "10 ГБ",
+        "n": 404,
+        "share_pct": 28
+      },
+      {
+        "group": "20 ГБ и больше",
+        "n": 238,
+        "share_pct": 16
+      }
+    ],
+    "average_check": [
+      {
+        "group": "сайт и приложения",
+        "n": 1134,
+        "mean_rub": 760,
+        "median_rub": 570,
+        "p25_rub": 340,
+        "p75_rub": 970
+      },
+      {
+        "group": "площадки",
+        "n": 344,
+        "mean_rub": 520,
+        "median_rub": 410,
+        "p25_rub": 240,
+        "p75_rub": 620
+      },
+      {
+        "group": "Турция, сайт и приложения",
+        "n": 339,
+        "mean_rub": 560,
+        "median_rub": 490,
+        "p25_rub": 330,
+        "p75_rub": 680
+      }
+    ],
+    "repeat_purchases": [
+      {
+        "group": "покупатели сайта и приложений с известным контактом",
+        "n": 744,
+        "repeat_buyers_pct": 26,
+        "top_up_same_country_in_validity_pct": 24,
+        "later_other_country_pct": 2,
+        "observation_weeks": 14.6
+      }
+    ],
+    "sales_channels": [
+      {
+        "group": "площадки против сайта и приложений",
+        "n": 1506,
+        "marketplaces_pct": 23,
+        "site_and_apps_pct": 77,
+        "mini_app_of_site_and_apps_pct": 49
+      }
+    ],
+    "payment_methods_site": [
+      {
+        "group": "сайт и приложения, способ известен (с конца сентября)",
+        "n": 978,
+        "sbp_pct": 86,
+        "card_pct": 13,
+        "other_pct": 1
+      }
+    ],
+    "purchase_time_of_day_msk": [
+      {
+        "group": "день (13–17)",
+        "n": 258,
+        "share_pct": 22
+      },
+      {
+        "group": "утро и полдень (9–13)",
+        "n": 252,
+        "share_pct": 22
+      },
+      {
+        "group": "ночь и раннее утро (0–9)",
+        "n": 244,
+        "share_pct": 21
+      },
+      {
+        "group": "поздний вечер (21–24)",
+        "n": 176,
+        "share_pct": 15
+      },
+      {
+        "group": "вечер (17–21)",
+        "n": 223,
+        "share_pct": 19
+      }
+    ],
+    "purchase_day_of_week_msk": [
+      {
+        "group": "понедельник",
+        "n": 160,
+        "share_pct": 14
+      },
+      {
+        "group": "вторник",
+        "n": 136,
+        "share_pct": 12
+      },
+      {
+        "group": "суббота",
+        "n": 188,
+        "share_pct": 16
+      },
+      {
+        "group": "воскресенье",
+        "n": 157,
+        "share_pct": 14
+      },
+      {
+        "group": "среда",
+        "n": 159,
+        "share_pct": 14
+      },
+      {
+        "group": "пятница",
+        "n": 173,
+        "share_pct": 15
+      },
+      {
+        "group": "четверг",
+        "n": 180,
+        "share_pct": 16
+      }
+    ],
+    "roaming_vs_esim_by_country": [
+      {
+        "group": "Турция, 3 ГБ",
+        "n": null,
+        "esim_price_rub": 200,
+        "operator_cheapest_rub": 1000,
+        "operator_cheapest_name": "МТС",
+        "saving_pct": 80,
+        "times_cheaper": 5
+      },
+      {
+        "group": "Египет, 3 ГБ",
+        "n": null,
+        "esim_price_rub": 450,
+        "operator_cheapest_rub": 1000,
+        "operator_cheapest_name": "МТС",
+        "saving_pct": 55,
+        "times_cheaper": 2.2
+      },
+      {
+        "group": "ОАЭ, 3 ГБ",
+        "n": null,
+        "esim_price_rub": 520,
+        "operator_cheapest_rub": 1150,
+        "operator_cheapest_name": "МТС",
+        "saving_pct": 55,
+        "times_cheaper": 2.2
+      },
+      {
+        "group": "Грузия, 3 ГБ",
+        "n": null,
+        "esim_price_rub": 360,
+        "operator_cheapest_rub": 999,
+        "operator_cheapest_name": "МегаФон",
+        "saving_pct": 64,
+        "times_cheaper": 2.8
+      },
+      {
+        "group": "Таиланд, 3 ГБ",
+        "n": null,
+        "esim_price_rub": 260,
+        "operator_cheapest_rub": 1150,
+        "operator_cheapest_name": "МТС",
+        "saving_pct": 77,
+        "times_cheaper": 4.3
+      },
+      {
+        "group": "Китай, 3 ГБ",
+        "n": null,
+        "esim_price_rub": 260,
+        "operator_cheapest_rub": 1150,
+        "operator_cheapest_name": "МТС",
+        "saving_pct": 77,
+        "times_cheaper": 4.3
+      },
+      {
+        "group": "Казахстан, 3 ГБ",
+        "n": null,
+        "esim_price_rub": 260,
+        "operator_cheapest_rub": 999,
+        "operator_cheapest_name": "МегаФон",
+        "saving_pct": 74,
+        "times_cheaper": 3.8
+      },
+      {
+        "group": "Италия, 3 ГБ",
+        "n": null,
+        "esim_price_rub": 220,
+        "operator_cheapest_rub": 1000,
+        "operator_cheapest_name": "МТС",
+        "saving_pct": 78,
+        "times_cheaper": 4.6
+      },
+      {
+        "group": "Турция, 5 ГБ",
+        "n": null,
+        "esim_price_rub": 270,
+        "operator_cheapest_rub": 1799,
+        "operator_cheapest_name": "МегаФон",
+        "saving_pct": 85,
+        "times_cheaper": 6.7
+      },
+      {
+        "group": "Египет, 5 ГБ",
+        "n": null,
+        "esim_price_rub": 650,
+        "operator_cheapest_rub": 1799,
+        "operator_cheapest_name": "МегаФон",
+        "saving_pct": 64,
+        "times_cheaper": 2.8
+      },
+      {
+        "group": "ОАЭ, 5 ГБ",
+        "n": null,
+        "esim_price_rub": 880,
+        "operator_cheapest_rub": 1150,
+        "operator_cheapest_name": "МТС",
+        "saving_pct": 24,
+        "times_cheaper": 1.3
+      },
+      {
+        "group": "Грузия, 5 ГБ",
+        "n": null,
+        "esim_price_rub": 580,
+        "operator_cheapest_rub": 1799,
+        "operator_cheapest_name": "МегаФон",
+        "saving_pct": 68,
+        "times_cheaper": 3.1
+      },
+      {
+        "group": "Таиланд, 5 ГБ",
+        "n": null,
+        "esim_price_rub": 430,
+        "operator_cheapest_rub": 1150,
+        "operator_cheapest_name": "МТС",
+        "saving_pct": 62,
+        "times_cheaper": 2.7
+      },
+      {
+        "group": "Китай, 5 ГБ",
+        "n": null,
+        "esim_price_rub": 410,
+        "operator_cheapest_rub": 1150,
+        "operator_cheapest_name": "МТС",
+        "saving_pct": 64,
+        "times_cheaper": 2.8
+      },
+      {
+        "group": "Казахстан, 5 ГБ",
+        "n": null,
+        "esim_price_rub": 420,
+        "operator_cheapest_rub": 1799,
+        "operator_cheapest_name": "МегаФон",
+        "saving_pct": 76,
+        "times_cheaper": 4.3
+      },
+      {
+        "group": "Италия, 5 ГБ",
+        "n": null,
+        "esim_price_rub": 360,
+        "operator_cheapest_rub": 1799,
+        "operator_cheapest_name": "МегаФон",
+        "saving_pct": 80,
+        "times_cheaper": 5.1
+      }
+    ],
+    "roaming_vs_esim": [
+      {
+        "group": "3 ГБ: пакет eSIM SOS (15 дней) против самого дешёвого пакета оператора с таким же или большим объёмом",
+        "n": 8,
+        "our_price_rub_median": 260,
+        "operator_cheapest_rub_median": 1000,
+        "saving_pct_median": 75,
+        "saving_pct_min": 55,
+        "saving_pct_max": 80,
+        "times_cheaper_median": 4.1
+      },
+      {
+        "group": "5 ГБ: пакет eSIM SOS (30 дней) против самого дешёвого пакета оператора с таким же или большим объёмом",
+        "n": 8,
+        "our_price_rub_median": 430,
+        "operator_cheapest_rub_median": 1800,
+        "saving_pct_median": 66,
+        "saving_pct_min": 24,
+        "saving_pct_max": 85,
+        "times_cheaper_median": 2.9
+      }
+    ],
+    "internet_exit_country": [
+      {
+        "group": "Турция",
+        "n": 305,
+        "main_exit": "Нидерланды",
+        "main_exit_pct": 81
+      },
+      {
+        "group": "Европа (малые страны вместе)",
+        "n": 33,
+        "main_exit": "Франция, Нидерланды, Великобритания",
+        "main_exit_pct": 61
+      },
+      {
+        "group": "Грузия",
+        "n": 64,
+        "main_exit": "Великобритания",
+        "main_exit_pct": 100
+      },
+      {
+        "group": "Египет",
+        "n": 81,
+        "main_exit": "EU",
+        "main_exit_pct": 54
+      },
+      {
+        "group": "СНГ и Кавказ (малые страны вместе)",
+        "n": 22,
+        "main_exit": "Великобритания",
+        "main_exit_pct": 91
+      },
+      {
+        "group": "Казахстан",
+        "n": 40,
+        "main_exit": "Великобритания",
+        "main_exit_pct": 100
+      },
+      {
+        "group": "Беларусь",
+        "n": 68,
+        "main_exit": "Великобритания",
+        "main_exit_pct": 97
+      },
+      {
+        "group": "Армения",
+        "n": 40,
+        "main_exit": "Великобритания",
+        "main_exit_pct": 100
+      },
+      {
+        "group": "Другое (малые страны вместе)",
+        "n": 60,
+        "main_exit": "Сингапур",
+        "main_exit_pct": 30
+      },
+      {
+        "group": "Узбекистан",
+        "n": 44,
+        "main_exit": "Великобритания",
+        "main_exit_pct": 100
+      },
+      {
+        "group": "Китай",
+        "n": 86,
+        "main_exit": "Гонконг",
+        "main_exit_pct": 100
+      },
+      {
+        "group": "Япония",
+        "n": 23,
+        "main_exit": "Гонконг",
+        "main_exit_pct": 100
+      },
+      {
+        "group": "ОАЭ",
+        "n": 55,
+        "main_exit": "Европа (несколько стран)",
+        "main_exit_pct": 76
+      },
+      {
+        "group": "Вьетнам",
+        "n": 27,
+        "main_exit": "Гонконг",
+        "main_exit_pct": 70
+      },
+      {
+        "group": "Индонезия",
+        "n": 34,
+        "main_exit": "Сингапур",
+        "main_exit_pct": 97
+      },
+      {
+        "group": "Таиланд",
+        "n": 66,
+        "main_exit": "Гонконг",
+        "main_exit_pct": 86
+      },
+      {
+        "group": "Азия (малые страны вместе)",
+        "n": 24,
+        "main_exit": "Сингапур",
+        "main_exit_pct": 67
+      }
+    ],
+    "support_topics": [
+      {
+        "group": "Технические: не ставится, не работает интернет, телефон не поддерживает eSIM",
+        "n": 43,
+        "share_of_people_with_a_topic_pct": 45,
+        "messages": 68
+      },
+      {
+        "group": "Деньги, заказ и вопросы: возврат, поиск заказа, бонус за отзыв, остаток и докупка, вопросы до покупки",
+        "n": 33,
+        "share_of_people_with_a_topic_pct": 34,
+        "messages": 62
+      },
+      {
+        "group": "Не удалось отнести к теме (нетипичные формулировки)",
+        "n": 81,
+        "share_of_people_with_a_topic_pct": 84,
+        "messages": 195
+      }
+    ],
+    "support_response": [
+      {
+        "group": "время от сообщения до ответа или закрытия",
+        "n": 352,
+        "median_minutes": 8,
+        "p90_minutes": 20,
+        "answered_pct": 100
+      }
+    ],
+    "support_contact_rate": [
+      {
+        "group": "все оплаченные заказы за период ведения журнала",
+        "n": 609,
+        "orders_with_support_chat_pct": 14
+      }
+    ]
+  },
+  "suppressed_groups": 30,
+  "meta": {
+    "excluded": {
+      "manual": 59,
+      "stand": 21
+    },
+    "pool": {
+      "in_pool": 1825,
+      "capped": false,
+      "orders_with_live_profile": 1113,
+      "cancelled_profiles": 209,
+      "orders_without_profile_in_pool": 184
+    },
+    "trip_date": {
+      "filled": 234,
+      "equals_purchase_day_or_earlier_pct": 68,
+      "ahead_1d_or_more": 75,
+      "usable_for_publication": true
+    },
+    "roaming": {
+      "checked_at": "2026-11-14",
+      "operators_region": "Москва",
+      "countries": 9,
+      "rate_used_rub_per_usd": 82.8,
+      "promo_percent": null,
+      "promo_until": null,
+      "note": "расчёт, не выборка: n — число стран; цены eSIM — каталог на момент сборки, с действующей акцией; пакеты операторов разного срока"
+    },
+    "support": {
+      "client_messages": 352,
+      "people_total": 98,
+      "people_with_topic": 96,
+      "people_in_unpublished_groups": 0,
+      "window_from_week": "2026-11-02",
+      "note": "тема — по ключевым словам; человек может быть в нескольких группах; журнал — только обращения в бот поддержки"
+    },
+    "window": {
+      "first_week": "2026-08-31",
+      "last_week": "2026-12-07",
+      "orders_in_scope": 1506
+    }
+  }
+}
