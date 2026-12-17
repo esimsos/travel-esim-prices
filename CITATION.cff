@@ -3,7 +3,9 @@ message: "If you use this data, please cite it as below."
 type: dataset
 title: "Travel eSIM prices by country — open data (eSIM SOS)"
 authors:
-  - name: "eSIM SOS"
+  - family-names: "Буранкаева"
+    given-names: "Гульназира"
+    affiliation: "eSIM SOS"
     website: "https://esimsos.net"
 url: "https://esimsos.net/data"
 doi: 10.5281/zenodo.25122411

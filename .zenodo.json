@@ -3,7 +3,8 @@
   "title": "Travel eSIM prices by country — open data (eSIM SOS)",
   "creators": [
     {
-      "name": "eSIM SOS"
+      "name": "Буранкаева, Гульназира",
+      "affiliation": "eSIM SOS"
     }
   ],
   "description": "<p>Retail prices of prepaid data-only travel eSIM plans sold by eSIM SOS (https://esimsos.net) for 200+ countries and regions, in US dollars and Russian rubles, plus aggregated order statistics.</p><ul><li><b>data/esim-prices.json</b>: the full price feed. Per plan: ISO country code, country name (Russian), plan id, data in GB, validity in days, price in USD and RUB, price per GB in RUB, previous price, local partner networks, regional-plan flag, country page URL, check time (checked_at) and the Bank of Russia USD/RUB rate used (rub_rate).</li><li><b>data/esim-prices.csv</b>: all plans as one table.</li><li><b>data/insights.json</b>: aggregates from paid eSIM SOS orders: share of plans used up, data used, QR code delivery time, installation and first connection, demand by country, support response time. Groups under 20 observations are not published; no customer data.</li></ul><p>Prices are eSIM SOS retail prices, the same as on the store's country pages; no wholesale prices or margins. They are a single seller's prices, not a market index. Ruble prices are converted from USD at the Bank of Russia rate of the day. The live feed (https://esimsos.net/feeds/esim-prices.json) is rebuilt every 30 minutes; each version of this record is a dated snapshot.</p><p>Attribution: eSIM SOS, https://esimsos.net/data</p>",
